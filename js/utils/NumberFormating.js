@@ -358,7 +358,7 @@ var format = f = function(decimal, precision=3) {
 	else if (player.notation == 'BEAF') {
 		return formatBEAF(decimal)
 	}
-	else return formatSciEng(decimal, precision)
+	else return standard(decimal, precision)
 }
 
 function formatSciEng(decimal, precision) {
